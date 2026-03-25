@@ -74,7 +74,8 @@ async def show_users(message: Message):
     if approved:
         text += "✅ <b>Qabul qilinganlar:</b>\n"
         for u in approved[:10]:
-            text += f"• {u['full_name']} (@{u['username'] or 'yo\'q'}) — <code>{u['telegram_id']}</code>\n"
+            username = u['username'] or 'yoq'
+            text += f"• {u['full_name']} (@{username}) — <code>{u['telegram_id']}</code>\n"
         if len(approved) > 10:
             text += f"... va yana {len(approved) - 10} ta\n"
 

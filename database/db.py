@@ -1,5 +1,6 @@
 import sqlite3
 import logging
+from typing import Optional
 from config import DB_PATH
 
 logger = logging.getLogger(__name__)
@@ -57,7 +58,7 @@ def init_db():
 
 # ── User operations ──────────────────────────────────────────────────────────
 
-def upsert_user(telegram_id: int, username: str | None, full_name: str):
+def upsert_user(telegram_id: int, username: Optional[str], full_name: str):
     conn = get_connection()
     conn.execute("""
         INSERT INTO users (telegram_id, username, full_name)

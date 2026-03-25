@@ -127,7 +127,7 @@ async def _finish_registration(message: Message, state: FSMContext, bot: Bot, ph
         f"🎂 <b>Yosh:</b> {age}\n"
         f"📱 <b>Telefon:</b> {phone}\n"
         f"🆔 <b>ID:</b> <code>{user.id}</code>\n"
-        f"👤 <b>Username:</b> @{user.username or 'yo\'q'}\n"
+        f"👤 <b>Username:</b> @{user.username or 'yoq'}\n"
         f"📋 <b>Ariza #:</b> {app_id}"
     )
 

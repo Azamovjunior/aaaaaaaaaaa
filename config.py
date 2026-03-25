@@ -9,7 +9,7 @@ ADMIN_IDS = list(map(int, os.getenv("ADMIN_IDS", "123456789").split(",")))
 
 # Groq AI settings
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "YOUR_GROQ_API_KEY_HERE")
-GROQ_MODEL = "llama3-8b-8192"
+GROQ_MODEL = "llama-3.3-70b-versatile"
 
 # Channel settings
 CHANNEL_LINK = os.getenv("CHANNEL_LINK", "https://t.me/your_channel")
